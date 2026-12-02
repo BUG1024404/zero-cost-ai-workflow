@@ -1,7 +1,11 @@
 {
-  "checked_at": "2026-12-01T14:02:50.982781+00:00",
+  "checked_at": "2026-12-02T19:56:04.932660+00:00",
   "eligible": [],
   "needs_parameter_verification": [
+    {
+      "id": "scaledown/toolcall:free",
+      "context_length": 1000000
+    },
     {
       "id": "baidu/ernie-5.5-flash-preview:free",
       "context_length": 1024000
@@ -9,10 +13,6 @@
     {
       "id": "liquid/lfm-3-1.7b:free",
       "context_length": 262144
-    },
-    {
-      "id": "particle-ai/particle-1:free",
-      "context_length": 1048576
     },
     {
       "id": "recursive/flint-v1.0:free",
@@ -59,8 +59,8 @@
     "nvidia/nemotron-3.5-lightning:free",
     "nvidia/nemotron-3.5-super-vl:free",
     "openrouter/free",
-    "particle-ai/particle-1:free",
-    "recursive/flint-v1.0:free"
+    "recursive/flint-v1.0:free",
+    "scaledown/toolcall:free"
   ],
   "free_count": 13
 }
