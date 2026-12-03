@@ -1,7 +1,15 @@
 {
-  "checked_at": "2026-12-02T19:56:04.932660+00:00",
+  "checked_at": "2026-12-03T23:33:46.517896+00:00",
   "eligible": [],
   "needs_parameter_verification": [
+    {
+      "id": "~recursive/flint-latest:free",
+      "context_length": 262144
+    },
+    {
+      "id": "recursive/flint-v1.1:free",
+      "context_length": 262144
+    },
     {
       "id": "scaledown/toolcall:free",
       "context_length": 1000000
@@ -15,8 +23,8 @@
       "context_length": 262144
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "context_length": 262144
+      "id": "particle-ai/particle-1:free",
+      "context_length": 1048576
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl:free",
@@ -59,8 +67,10 @@
     "nvidia/nemotron-3.5-lightning:free",
     "nvidia/nemotron-3.5-super-vl:free",
     "openrouter/free",
-    "recursive/flint-v1.0:free",
-    "scaledown/toolcall:free"
+    "particle-ai/particle-1:free",
+    "recursive/flint-v1.1:free",
+    "scaledown/toolcall:free",
+    "~recursive/flint-latest:free"
   ],
-  "free_count": 13
+  "free_count": 15
 }
