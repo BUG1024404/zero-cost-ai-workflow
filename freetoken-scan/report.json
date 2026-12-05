@@ -1,7 +1,11 @@
 {
-  "checked_at": "2026-12-04T12:48:54.631466+00:00",
+  "checked_at": "2026-12-05T05:51:55.326765+00:00",
   "eligible": [],
   "needs_parameter_verification": [
+    {
+      "id": "stealth/tinsel-alpha",
+      "context_length": 1048576
+    },
     {
       "id": "~recursive/flint-latest:free",
       "context_length": 262144
@@ -70,7 +74,8 @@
     "particle-ai/particle-1:free",
     "recursive/flint-v1.1:free",
     "scaledown/toolcall:free",
+    "stealth/tinsel-alpha",
     "~recursive/flint-latest:free"
   ],
-  "free_count": 15
+  "free_count": 16
 }
