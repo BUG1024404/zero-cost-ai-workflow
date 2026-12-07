@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T05:39:15.369184+00:00",
+  "checked_at": "2026-12-07T05:59:14.458027+00:00",
   "eligible": [],
   "needs_parameter_verification": [
     {
@@ -17,10 +17,6 @@
     {
       "id": "scaledown/toolcall:free",
       "context_length": 1000000
-    },
-    {
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "context_length": 1024000
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -60,7 +56,6 @@
     }
   ],
   "free_ids": [
-    "baidu/ernie-5.5-flash-preview:free",
     "google/gemma-4-26b-a4b-it:free",
     "google/gemma-4-31b-it:free",
     "google/lyria-3-clip-preview",
@@ -77,5 +72,5 @@
     "stealth/tinsel-alpha",
     "~recursive/flint-latest:free"
   ],
-  "free_count": 16
+  "free_count": 15
 }
