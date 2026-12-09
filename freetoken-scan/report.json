@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-08T09:40:46.604994+00:00",
+  "checked_at": "2026-12-09T09:25:31.754162+00:00",
   "eligible": [],
   "needs_parameter_verification": [
     {
-      "id": "stealth/tinsel-alpha",
+      "id": "meta/muse-ember-1.1:free",
       "context_length": 1048576
     },
     {
@@ -61,6 +61,7 @@
     "google/lyria-3-clip-preview",
     "google/lyria-3-pro-preview",
     "liquid/lfm-3-1.7b:free",
+    "meta/muse-ember-1.1:free",
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
     "nvidia/nemotron-3-ultra-550b-a55b:free",
     "nvidia/nemotron-3.5-lightning:free",
@@ -69,7 +70,6 @@
     "particle-ai/particle-1:free",
     "recursive/flint-v1.1:free",
     "scaledown/toolcall:free",
-    "stealth/tinsel-alpha",
     "~recursive/flint-latest:free"
   ],
   "free_count": 15
