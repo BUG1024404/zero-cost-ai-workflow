@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T12:15:59.012273+00:00",
+  "checked_at": "2026-12-15T18:08:49.620640+00:00",
   "eligible": [],
   "needs_parameter_verification": [
     {
@@ -62,8 +62,6 @@
   "free_ids": [
     "google/gemma-4-26b-a4b-it:free",
     "google/gemma-4-31b-it:free",
-    "google/lyria-3-clip-preview",
-    "google/lyria-3-pro-preview",
     "liquid/lfm-3-1.7b:free",
     "meta/muse-ember-1.1:free",
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -77,5 +75,5 @@
     "~recursive/flint-latest:free",
     "~z-ai/glm-latest:free"
   ],
-  "free_count": 16
+  "free_count": 14
 }
