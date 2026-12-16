@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-15T18:08:49.620640+00:00",
+  "checked_at": "2026-12-16T10:55:25.574530+00:00",
   "eligible": [],
   "needs_parameter_verification": [
     {
-      "id": "meta/muse-ember-1.1:free",
-      "context_length": 1048576
+      "id": "scaledown/toolcall-fast:free",
+      "context_length": 100000
     },
     {
       "id": "~recursive/flint-latest:free",
@@ -63,13 +63,13 @@
     "google/gemma-4-26b-a4b-it:free",
     "google/gemma-4-31b-it:free",
     "liquid/lfm-3-1.7b:free",
-    "meta/muse-ember-1.1:free",
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
     "nvidia/nemotron-3-ultra-550b-a55b:free",
     "nvidia/nemotron-3.5-lightning:free",
     "nvidia/nemotron-3.5-super-vl:free",
     "openrouter/free",
     "recursive/flint-v1.1:free",
+    "scaledown/toolcall-fast:free",
     "scaledown/toolcall:free",
     "z-ai/glm-5.3:free",
     "~recursive/flint-latest:free",
