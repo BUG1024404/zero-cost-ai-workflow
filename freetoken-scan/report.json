@@ -1,7 +1,11 @@
 {
-  "checked_at": "2026-12-19T03:44:12.889869+00:00",
+  "checked_at": "2026-12-20T03:30:19.769020+00:00",
   "eligible": [],
   "needs_parameter_verification": [
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "context_length": 1048576
+    },
     {
       "id": "scaledown/toolcall-fast:free",
       "context_length": 100000
@@ -68,6 +72,7 @@
     "nvidia/nemotron-3.5-lightning:free",
     "nvidia/nemotron-3.5-super-vl:free",
     "openrouter/free",
+    "prime-intellect/intellect-4:free",
     "recursive/flint-v1.1:free",
     "scaledown/toolcall-fast:free",
     "scaledown/toolcall:free",
@@ -75,5 +80,5 @@
     "~recursive/flint-latest:free",
     "~z-ai/glm-latest:free"
   ],
-  "free_count": 14
+  "free_count": 15
 }
